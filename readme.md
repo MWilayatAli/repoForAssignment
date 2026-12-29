@@ -10,3 +10,5 @@ Release status: Approved
 
 Feature: New dashboard
 
+Feature validation passed
+
